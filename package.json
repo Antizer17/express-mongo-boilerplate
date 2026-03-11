@@ -1,0 +1,25 @@
+{
+  "name": "database-setup",
+  "version": "1.0.0",
+  "description": "A practice project for learning to set up a database",
+  "homepage": "https://github.com/Antizer17/express-mongo-boilerplate#readme",
+  "bugs": {
+    "url": "https://github.com/Antizer17/express-mongo-boilerplate/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Antizer17/express-mongo-boilerplate.git"
+  },
+  "license": "ISC",
+  "author": "Sameer",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node --env-file=.env index.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "mongoose": "^9.2.4"
+  }
+}
